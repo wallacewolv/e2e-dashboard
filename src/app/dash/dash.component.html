@@ -1,0 +1,13 @@
+<h1>Dashboard de Testes Playwright</h1>
+
+<div>
+  <button *ngFor="let c of cenarios" (click)="run(c.folder)">
+    {{ c.name }}
+  </button>
+</div>
+
+<hr />
+
+<button (click)="openUI()">Abrir Playwright UI</button>
+
+<pre>{{ output() }}</pre>
